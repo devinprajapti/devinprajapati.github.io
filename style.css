@@ -1,0 +1,38 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI';
+  background: linear-gradient(135deg, #000000, #1f1f1f);
+  color: white;
+}
+
+header {
+  text-align: center;
+  padding: 50px;
+  background: linear-gradient(90deg, red, orange);
+}
+
+.card {
+  margin: 20px;
+  padding: 20px;
+  border-radius: 15px;
+  background: #222;
+  box-shadow: 0 0 10px rgba(255,0,0,0.3);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.skills span {
+  display: inline-block;
+  background: red;
+  padding: 8px 12px;
+  margin: 5px;
+  border-radius: 10px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+}
